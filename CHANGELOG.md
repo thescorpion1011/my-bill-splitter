@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.1.1
+- No changes since last release.
+
 ## v0.1.0
 - Split a bill equally between people
 - Track who paid for what across a trip
